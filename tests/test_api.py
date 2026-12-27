@@ -302,7 +302,7 @@ def test_safe_file_name_shortens_long_names() -> None:
 
 def test_user_agent_is_not_a_talk_app() -> None:
     """Talk checks the version of its own apps; we must not look like one."""
-    assert USER_AGENT == f"Nextcloud Talk HA/{VERSION} (Home Assistant)"
+    assert USER_AGENT == f"Nextcloud Talk for Home Assistant/{VERSION}"
     for agent in (USER_AGENT, LOGIN_FLOW_DEVICE_NAME):
         assert "Nextcloud-Talk" not in agent
         assert not agent.startswith("Mozilla/")

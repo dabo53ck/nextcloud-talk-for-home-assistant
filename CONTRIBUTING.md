@@ -4,12 +4,12 @@ Bug reports, ideas and pull requests are welcome.
 
 ## Reporting a problem
 
-Use the [issue forms](https://github.com/dabo53ck/nextcloud-talk-ha/issues/new/choose).
+Use the [issue forms](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/issues/new/choose).
 Diagnostics and a debug log help most (see
 [Troubleshooting](README.md#troubleshooting)).
 
 For questions about how to use it, use
-[Discussions](https://github.com/dabo53ck/nextcloud-talk-ha/discussions).
+[Discussions](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/discussions).
 
 ## Making a change
 

@@ -17,12 +17,12 @@ VERSION: Final = "0.2.0"
 # Own User-Agent for every request. It must never look like one of the Talk
 # apps ("Mozilla/5.0 (Android) Nextcloud-Talk v..."): Talk checks the
 # version of those clients and may answer 426 Upgrade Required.
-USER_AGENT: Final = f"Nextcloud Talk HA/{VERSION} (Home Assistant)"
+USER_AGENT: Final = f"Nextcloud Talk for Home Assistant/{VERSION}"
 
 # Sent as User-Agent when a browser sign-in (Login Flow v2) starts. Nextcloud
 # names the new app password after it in **Settings → Security**, so it has
 # to tell people which app the password belongs to.
-LOGIN_FLOW_DEVICE_NAME: Final = "Home Assistant (Nextcloud Talk HA)"
+LOGIN_FLOW_DEVICE_NAME: Final = "Home Assistant (Nextcloud Talk)"
 
 # Nextcloud deletes a browser sign-in that nobody confirmed after 20 minutes.
 LOGIN_FLOW_TIMEOUT: Final = 20 * 60
