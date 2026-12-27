@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [v0.2.1] - 2026-12-27
+
+### Changed
+
+- **The project is now called Nextcloud Talk for Home Assistant.** The old name
+  was Nextcloud Talk HA, and "HA" is also short for high availability. The
+  repository is now `dabo53ck/nextcloud-talk-for-home-assistant`, and links to
+  the old address still work. You do not have to change anything: entities,
+  automations and settings stay as they are.
+- New app passwords from the browser sign-in are called "Home Assistant
+  (Nextcloud Talk)". Existing ones keep their name.
+
 ## [v0.2.0] - 2026-12-25
 
 ### Added
