@@ -1,5 +1,5 @@
 [project]
-name = "nextcloud-talk-ha"
+name = "nextcloud-talk-for-home-assistant"
 version = "0.2.0"
 description = "Send messages and images from Home Assistant to Nextcloud Talk conversations."
 readme = "README.md"

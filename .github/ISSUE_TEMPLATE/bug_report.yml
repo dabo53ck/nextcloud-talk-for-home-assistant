@@ -70,10 +70,10 @@ body:
     attributes:
       label: Diagnostics
       description: >
-        Optional. Settings → Devices & services → Nextcloud Talk HA, three-dot menu of
-        the entry, Download diagnostics, then drag the file in here. The file
-        leaves out the app password, login name, user ID, server address,
-        conversation tokens and all names.
+        Optional. Settings → Devices & services → Nextcloud Talk for Home
+        Assistant, three-dot menu of the entry, Download diagnostics, then
+        drag the file in here. The file leaves out the app password, login
+        name, user ID, server address, conversation tokens and all names.
   - type: checkboxes
     id: checks
     attributes:

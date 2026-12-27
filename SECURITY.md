@@ -8,7 +8,7 @@ Only the latest release gets fixes.
 
 Please do not open a public issue. Report it privately instead:
 **Security → Report a vulnerability** in this repository
-([direct link](https://github.com/dabo53ck/nextcloud-talk-ha/security/advisories/new)).
+([direct link](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/security/advisories/new)).
 Include the version, what you found and how to reproduce it. Leave out real
 app passwords, server addresses, user names and conversation tokens.
 

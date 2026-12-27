@@ -11,16 +11,16 @@ radius of 46, stroked at 38. The ring has an outer radius of 102 and a wall of
 | Light | Dark | |
 | --- | --- | --- |
 | `icon.png` (256) / `icon@2x.png` (512) | `dark_icon.png` / `dark_icon@2x.png` | Square icon |
-| `logo.png` (958 × 256) / `logo@2x.png` (1916 × 512) | `dark_logo.png` / `dark_logo@2x.png` | Icon with the name "Nextcloud Talk HA" and the line "Home Assistant notifications for Nextcloud Talk" |
+| `logo.png` (911 × 256) / `logo@2x.png` (1823 × 512) | `dark_logo.png` / `dark_logo@2x.png` | Icon with the name "Nextcloud Talk for Home Assistant" on two lines |
 
 Colours, one violet family: house `#4B2888`, ring `#9D6FE3`; on dark
-backgrounds house `#AD95E1`, ring `#CCABFE`. In the logo the name is
-`#4B2888` with "HA" in the ring colour `#9D6FE3`, and the line below it
-`#6E6191`; on dark backgrounds `#EDE6FF`, `#CCABFE` and `#A99BC9`.
+backgrounds house `#AD95E1`, ring `#CCABFE`. In the logo, "Nextcloud Talk"
+is `#4B2888` (`#EDE6FF` on dark backgrounds) and "for Home Assistant" has
+the ring colour.
 
 The text in the logo is converted to outlines, so it looks the same
-everywhere: Liberation Sans Bold for the name and Liberation Sans Regular
-for the line below, set exactly as wide as the name.
+everywhere. Both lines are Liberation Sans Bold, the second one set exactly
+as wide as the first.
 
 This folder holds the SVG sources `icon.svg`, `dark_icon.svg`, `logo.svg`
 and `dark_logo.svg`. The PNGs are in
