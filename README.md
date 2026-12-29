@@ -8,7 +8,7 @@
 # Nextcloud Talk for Home Assistant
 
 [![Release](https://img.shields.io/github/v/release/dabo53ck/nextcloud-talk-for-home-assistant?label=release)](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/releases)
-[![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Custom-orange.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Catalog-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Validate](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/actions/workflows/validate.yml/badge.svg)](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/actions/workflows/validate.yml)
 [![Tests](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/dabo53ck/nextcloud-talk-for-home-assistant/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -75,9 +75,6 @@ bot or extra app.
 1. Open the link above, or go to **Settings → Marketplace** and search for **Nextcloud Talk for Home Assistant**.
 2. Select **Install**. If Home Assistant asks for a restart, restart it, then
    continue with [Setup](#setup).
-
-If the search finds nothing, select **Add from link** in the upper-right
-corner of **Settings → Marketplace** and enter `dabo53ck/nextcloud-talk-for-home-assistant`.
 
 ### Manual
 
